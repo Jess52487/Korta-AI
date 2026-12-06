@@ -1,4 +1,4 @@
-<p align="left"><img src="src/console/public/brand/korta-logo.svg" alt="Korta" width="320"></p>
+<p align="center"><img src="src/console/public/brand/korta-logo.svg" alt="Korta" width="320"></p>
 
 <h3 align="center">One AI agent that keeps a small shop’s shelves stocked: it sources, compares and pays suppliers on Stellar.</h3>
 
